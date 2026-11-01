@@ -1,0 +1,79 @@
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(19, 9, 93);
+}
+#calculator{
+    font-family: ariel, sans-serif;
+    background-color: black;
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+}
+#display{
+    width: 500px;
+    height: 50px;
+    padding: 20px;
+    font-size: 2rem;
+    text-align: center;
+    border: none;
+    background-color: rgb(103, 98, 98);
+    color: white;
+}
+
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+}
+button{
+    width:100px;
+    height: 70px;
+    border-radius: 50px;
+    border: none;
+    background-color: rgb(92, 65, 65);
+    color: aliceblue;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.del-btn {
+    background-color: #ff3b30;
+    color: white;
+    width: 70px;
+    height: 60px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.del-btn:hover {
+    background-color: #d63027;
+}
+
+.del-btn:active {
+    transform: scale(0.95);
+}
+button:hover{
+    background-color: rgb(104, 95, 95);
+}
+button:active{
+    background-color: hwb(0 52% 12%);
+}
+.operator-btn{
+    background-color: aqua;
+}
+.operator-btn:hover{
+    background-color: rgb(77, 101, 101);
+}
+.operator-btn:active{
+    background-color: rgb(200, 237, 90);
+}
+
