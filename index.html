@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Library System</title>
+
+    <!-- CSS connection -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2>Smart Library</h2>
+
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#seats">Available Seats</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+            </ul>
+
+            <button id="loginBtn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+
+        <!-- Welcome section -->
+        <section class="welcome" id="dashboard">
+            <h1>Welcome to Smart Library</h1>
+            <p>
+                Find and reserve your study space before
+                arriving at the library.
+            </p>
+        </section>
+
+        <!-- Statistics -->
+        <section class="statistics">
+
+            <div class="stat-card">
+                <h3>Total Seats</h3>
+                <p id="totalSeats">200</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Available Seats</h3>
+                <p id="availableSeats">200</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Reserved Seats</h3>
+                <p id="reservedSeats">0</p>
+            </div>
+
+        </section>
+
+        <!-- Seat selection -->
+        <section class="seats-section" id="seats">
+            <h2>Choose Your Study Space</h2>
+
+            <div class="seat-grid" id="seatGrid">
+                <!-- JavaScript will generate seats here -->
+            </div>
+        </section>
+
+        <!-- Reservation section -->
+        <section class="reservation-section" id="reservations">
+            <h2>My Reservations</h2>
+
+            <div id="reservationList">
+                <p>No reservations yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Smart Library Management System</p>
+    </footer>
+
+    <!-- JavaScript connection -->
+    <script src="index.js"></script>
+
+</body>
+</html>
